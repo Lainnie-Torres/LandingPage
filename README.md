@@ -1,10 +1,16 @@
 <h1>Lainnie Torres,<a href="https://linkedin.com/in/lsophia-torres-/"> IT Professional</a></h1>
 
-<h2>👨‍💻 Information Technology Projects:</h2>
+<h2>👨‍💻 IT & Cybersecurity Projects:</h2>
+
+
+<h3>- <a href="https://github.com/Sophia-Torres/OracleVirtualBox-ActiveDirectory/"> <b>T-Pot Honeypot Lab</b></a></h3>
+
+This project explores T-Pot, an open-source multi-honeypot platform used to observe network activity and investigate potential security threats. Deployed in an Ubuntu Server virtual machine using Oracle VirtualBox, the lab provides hands-on experience with Docker containers, honeypot services, security monitoring, and network threat analysis
+
 
 <h3>- <a href="https://github.com/Sophia-Torres/OracleVirtualBox-ActiveDirectory/"> <b>Oracle Virtual Box and Active Directory</b></a></h3>
 
-This lab simulates a basic Windows domain environment using **Oracle VirtualBox** on macOS. It includes the setup of a **Widows Server 2019** Domain Controller and a **Windows 10 client**, and demonstrates essential network services such as Active Directory, DNS, DHCP, and NAT configuration.
+This lab simulates a basic Windows domain environment using **Oracle VirtualBox** on macOS. It includes the setup of a **Windows Server 2019** Domain Controller and a **Windows 10 client**, and demonstrates essential network services such as Active Directory, DNS, DHCP, and NAT configuration.
 
 
 
