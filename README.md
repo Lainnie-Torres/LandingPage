@@ -3,7 +3,7 @@
 <h2>👨‍💻 IT & Cybersecurity Projects:</h2>
 
 
-<h3>- <a href="https://github.com/Sophia-Torres/OracleVirtualBox-ActiveDirectory/"> <b>T-Pot Honeypot Lab</b></a></h3>
+<h3>- <a href="https://github.com/Lainnie-Torres/tpot-honeypot-lab/tree/main#tpot-honeypot-lab/"> <b>T-Pot Honeypot Lab</b></a></h3>
 
 This project explores T-Pot, an open-source multi-honeypot platform used to observe network activity and investigate potential security threats. Deployed in an Ubuntu Server virtual machine using Oracle VirtualBox, the lab provides hands-on experience with Docker containers, honeypot services, security monitoring, and network threat analysis
 
